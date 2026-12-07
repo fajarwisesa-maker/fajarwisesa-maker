@@ -86,14 +86,29 @@ A snapshot of technologies in my learning and building toolkit—not a claim of 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
 </p>
 
+
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fajarwisesa-maker&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=48E0B8&amp;icon_color=F06018&amp;text_color=E6EDF3&amp;ring_color=FFD84A" alt="GitHub statistics for fajarwisesa-maker" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fajarwisesa-maker&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=48E0B8&amp;text_color=E6EDF3&amp;langs_count=8" alt="Most-used languages across repositories for fajarwisesa-maker" />
+  <img
+    src="./profile/stats.svg"
+    width="49%"
+    alt="GitHub statistics for fajarwisesa-maker"
+  />
+  <img
+    src="./profile/top-langs.svg"
+    width="49%"
+    alt="Most-used languages across repositories"
+  />
 </div>
 
-<p align="center"><sub>Stats are loaded from an external service, so they may occasionally be unavailable. Language estimates reflect repository contents, not necessarily proficiency.</sub></p>
+<p align="center">
+  <sub>
+    Automatically generated GitHub statistics.
+    Language estimates reflect repository contents, not proficiency.
+  </sub>
+</p>
+
 
 ## Contribution Snake
 
