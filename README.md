@@ -12,7 +12,7 @@
     <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/fajar-wisesa/"><img src="https://img.shields.io/badge/LINKEDIN-0B1020?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn" /></a>
     <a href="https://www.instagram.com/wise_esaa/"><img src="https://img.shields.io/badge/INSTAGRAM-0B1020?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
-    <a href="https://www.youtube.com/@hi_bewise"><img src="https://img.shields.io/badge/YOUTUBE-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
+    <a href="https://www.youtube.com/@hi.bewise"><img src="https://img.shields.io/badge/YOUTUBE-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
   </p>
 </div>
 
