@@ -160,7 +160,7 @@
   <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/fajar-wisesa/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/wise_esaa/"><img src="https://img.shields.io/badge/Instagram-0B1020?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@hi_bewise"><img src="https://img.shields.io/badge/YouTube-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@hi.bewise"><img src="https://img.shields.io/badge/YouTube-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
   <br /><br />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,52:0F766E,100:0B1020&height=120&section=footer" alt="Decorative gradient footer" />
   <sub><code>BUILD WITH CURIOSITY // IMPROVE WITH EVERY ITERATION</code></sub>
