@@ -44,7 +44,7 @@
 
 ---
 
-## <code>01 / FEATURED PROJECT</code>
+## <code>FEATURED PROJECT</code>
 
 <table>
   <tr>
@@ -57,8 +57,6 @@
     </td>
   </tr>
 </table>
-
-## <code>02 / SELECTED WORK</code>
 
 <table>
   <tr>
@@ -114,8 +112,6 @@
 
 ---
 
-## <code>03 / TOOLKIT</code>
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,java,dart,git,github&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, Java, Dart, Git and GitHub icons" />
   <p><sub>Technologies used across my learning and project work. Languages shown do not imply equal proficiency in every tool.</sub></p>
@@ -140,8 +136,6 @@
 
 ---
 
-## <code>04 / CONTRIBUTION LOOP</code>
-
 <div align="center">
   <p><sub>Small steps, consistent iteration, and projects that keep moving.</sub></p>
   <picture>
@@ -153,7 +147,7 @@
 
 ---
 
-## <code>05 / CONNECT</code>
+## <code>Lets CONNECT😁</code>
 
 <div align="center">
   <p>Interested in technology, useful products, and learning through building?</p>
