@@ -117,19 +117,28 @@
   <p><sub>Technologies used across my learning and project work. Languages shown do not imply equal proficiency in every tool.</sub></p>
 </div>
 
-<table>
+<table align="center" width="100%">
   <tr>
-    <td width="33%" align="center" valign="top">
+    <td align="center" width="33%">
       <h3>⌘ Software</h3>
-      Application development<br />Problem solving
+      <p>
+        Application development<br>
+        Problem solving
+      </p>
     </td>
-    <td width="33%" align="center" valign="top">
+    <td align="center" width="33%">
       <h3>⌘ Web</h3>
-      Front-end development<br />Web applications
+      <p>
+        Front-end development<br>
+        Web applications
+      </p>
     </td>
-    <td width="33%" align="center" valign="top">
+    <td align="center" width="33%">
       <h3>⌘ AI</h3>
-      AI integrations<br />Intelligent applications
+      <p>
+        AI integrations<br>
+        Intelligent applications
+      </p>
     </td>
   </tr>
 </table>
