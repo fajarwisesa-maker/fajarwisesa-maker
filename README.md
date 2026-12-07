@@ -1,138 +1,167 @@
-<!--
-PROFILE README — fajarwisesa-maker
-Before publishing:
-1. Create a PUBLIC repository named exactly: fajarwisesa-maker
-2. Put this file at the repository root as README.md
-3. Verify the Instagram and YouTube URLs below.
-4. Remove or change any technology badge that does not reflect your actual experience.
-5. The contribution snake requires the GitHub Actions workflow described separately in the setup instructions.
--->
+<!-- =========================================================
+     FAJAR WISESA | GITHUB PROFILE README
+     Profile repository: fajarwisesa-maker/fajarwisesa-maker
+     ========================================================= -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:48E0B8,75:F06018,100:FFD84A&amp;height=190&amp;section=header&amp;text=FAJAR%20WISESA&amp;fontSize=42&amp;fontColor=F8F9FA&amp;fontAlignY=36&amp;desc=INFORMATICS%20%E2%80%A2%20CREATIVE%20DEVELOPER&amp;descAlignY=58&amp;descSize=14&amp;animation=fadeIn" width="100%" alt="Fajar Wisesa — Informatics Student and Creative Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,48:0F766E,100:7C3AED&height=220&section=header&text=FAJAR%20WISESA&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=SOFTWARE%20AND%20AI%20AND%20CREATIVE%20BUILDING&descSize=16&descAlignY=57&animation=fadeIn" alt="Fajar Wisesa — Software, AI, Creative Building" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=48E0B8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=48&amp;lines=Informatics+student+building+software%2C+AI+projects%2C+and+ideas+that+solve+real+problems.;Exploring+software+and+AI+through+projects.;Learning+by+building." alt="Typing headline: Informatics student building software, AI projects, and ideas that solve real problems." />
-
-  <p>
-    <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GitHub-fajarwisesa--maker-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub: fajarwisesa-maker" /></a>
-    <img src="https://img.shields.io/badge/President%20University-Informatics-48E0B8?style=for-the-badge&amp;logoColor=0D1117" alt="Informatics student at President University" />
-    <img src="https://img.shields.io/badge/BUILD-LEARN-IMPROVE-F06018?style=for-the-badge" alt="Build, learn, improve" />
-  </p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=5EEAD4&center=true&vCenter=true&width=720&height=55&lines=Informatics+Student+%40+President+University;Building+software+and+AI-powered+experiences;Turning+ideas+into+working+projects;Learn.+Build.+Iterate." alt="Animated introduction" />
 
   <p>
-    <a href="#about">About</a> ·
-    <a href="#featured-projects">Projects</a> ·
-    <a href="#tech-stack">Tech Stack</a> ·
-    <a href="#github-stats">GitHub Stats</a> ·
-    <a href="#connect">Connect</a>
+    <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/fajar-wisesa/"><img src="https://img.shields.io/badge/LINKEDIN-0B1020?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn" /></a>
+    <a href="https://www.instagram.com/wise_esaa/"><img src="https://img.shields.io/badge/INSTAGRAM-0B1020?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
+    <a href="https://www.youtube.com/@hi_bewise"><img src="https://img.shields.io/badge/YOUTUBE-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
   </p>
 </div>
 
 ---
 
-## About
-
-Hi, I'm **Fajar Ilham Surya Wisesa**, an Informatics student at **President University, Indonesia**.
-
-I enjoy exploring technology by building projects—from software ideas to AI-related experiments. This profile is a living log of what I'm learning, what I'm building, and what I want to improve next.
-
-- 🎓 Studying Informatics at President University
-- 🧠 Interested in software development and AI
-- 🧪 Learning through hands-on projects and experimentation
-- 🌱 Focused on steady progress, one build at a time
-
-> **My approach:** make an idea tangible, learn from the process, then make the next version better.
-
-## Featured Projects
-
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>📦 StockAdvisor</h3>
-      <p><strong>Inventory recommendation project</strong></p>
-      <p>A project focused on inventory recommendations.</p>
-      <a href="https://github.com/fajarwisesa-maker/stockadvisor"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View StockAdvisor repository" /></a>
+    <td width="56%" valign="top">
+      <h2>⚡ About me</h2>
+      <p>I'm <strong>Fajar Ilham Surya Wisesa</strong>, an Informatics student at <strong>President University, Indonesia</strong>.</p>
+      <p>I build software, explore AI integrations, and turn ideas into practical projects. This profile is a snapshot of what I'm working on, learning, and improving.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FOCUS-Software%20Development-0F766E?style=flat-square" alt="Software development focus" />
+        <img src="https://img.shields.io/badge/FOCUS-Web%20Apps-0F766E?style=flat-square" alt="Web applications focus" />
+        <img src="https://img.shields.io/badge/FOCUS-AI%20Integration-7C3AED?style=flat-square" alt="AI integration focus" />
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧩 SetaraKerja</h3>
-      <p><strong>TypeScript project</strong></p>
-      <p>A project built with TypeScript.</p>
-      <a href="https://github.com/fajarwisesa-maker/setarakerja"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View SetaraKerja repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>💸 Lido Flow</h3>
-      <p><strong>Finance assistant app</strong></p>
-      <p>A personal finance app concept. The repository link has not been added yet—add it here once the correct URL is confirmed.</p>
-      <!-- TODO: Add the verified Lido Flow repository or live demo URL. -->
+    <td width="44%" valign="top">
+      <h3>⌘ / profile.config</h3>
+      <table>
+        <tr><td><code>role</code></td><td>Informatics student</td></tr>
+        <tr><td><code>based_at</code></td><td>Indonesia</td></tr>
+        <tr><td><code>build_mode</code></td><td>Learn by building</td></tr>
+        <tr><td><code>current_goal</code></td><td>Make useful things</td></tr>
+      </table>
     </td>
   </tr>
 </table>
 
-<sub>Project descriptions are intentionally brief. Expand each one with its real problem, key features, your contribution, and a demo link when those details are ready to share.</sub>
+---
 
-## Tech Stack
+## <code>01 / FEATURED PROJECT</code>
 
-A snapshot of technologies in my learning and building toolkit—not a claim of mastery. Keep only the badges that accurately reflect your experience.
+<table>
+  <tr>
+    <td valign="top">
+      <p><img src="https://img.shields.io/badge/FEATURED-STACK%202026-7C3AED?style=for-the-badge" alt="Featured STACK 2026 project" /> <img src="https://img.shields.io/badge/CASE-01-0F766E?style=for-the-badge" alt="Case 1" /></p>
+      <h2>◈ NextBatch</h2>
+      <p><strong>A campus project continuity and cross-batch handover platform.</strong></p>
+      <p>Listed as <em>STACK 2026, Case 1</em>. The project description focuses on continuity and handover between student batches.</p>
+      <a href="https://github.com/fajarwisesa-maker/nextbatch"><strong>EXPLORE REPOSITORY&nbsp; ↗</strong></a>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</p>
+## <code>02 / SELECTED WORK</code>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌁ SetaraKerja</h3>
+      <p><img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
+      <p>Public TypeScript repository.</p>
+      <a href="https://github.com/fajarwisesa-maker/setarakerja">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌁ A-Escape-Scam-Room</h3>
+      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /></p>
+      <p>Public repository; HTML is the primary language shown on GitHub.</p>
+      <a href="https://github.com/fajarwisesa-maker/A-escape-scam-room">View repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌁ Stratum</h3>
+      <p><img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" /></p>
+      <p>Public JavaScript repository.</p>
+      <a href="https://github.com/fajarwisesa-maker/Stratum">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌁ Cascade</h3>
+      <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /></p>
+      <p>Public HTML repository.</p>
+      <a href="https://github.com/fajarwisesa-maker/Cascade">View repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌁ Portfolio</h3>
+      <p><img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
+      <p>Public TypeScript repository.</p>
+      <a href="https://github.com/fajarwisesa-maker/Portfolio">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌁ More experiments</h3>
+      <p>Explore the complete list of public repositories for more coursework and experiments.</p>
+      <a href="https://github.com/fajarwisesa-maker?tab=repositories"><strong>ALL PUBLIC REPOSITORIES ↗</strong></a>
+    </td>
+  </tr>
+</table>
 
-## GitHub Stats
+<details>
+  <summary><strong>Private / in-progress projects</strong></summary>
+  <br />
+  <p><strong>StockAdvisor</strong> — inventory recommendation project for small shops using Bayes + SAW, based on the repository description. The repository is private.</p>
+  <p><strong>Lido Flow</strong> — personal finance assistant app. The repository is private.</p>
+  <p><sub>These projects are listed for context; their source code is not publicly available.</sub></p>
+</details>
+
+---
+
+## <code>03 / TOOLKIT</code>
 
 <div align="center">
-  <img
-    src="./profile/stats.svg"
-    width="49%"
-    alt="GitHub statistics for fajarwisesa-maker"
-  />
-  <img
-    src="./profile/top-langs.svg"
-    width="49%"
-    alt="Most-used languages across repositories"
-  />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,java,dart,git,github&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS, Java, Dart, Git and GitHub icons" />
+  <p><sub>Technologies used across my learning and project work. Languages shown do not imply equal proficiency in every tool.</sub></p>
 </div>
 
-<p align="center">
-  <sub>
-    Automatically generated GitHub statistics.
-    Language estimates reflect repository contents, not proficiency.
-  </sub>
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>⌘ Software</h3>
+      Application development<br />Problem solving
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>⌘ Web</h3>
+      Front-end development<br />Web applications
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>⌘ AI</h3>
+      AI integrations<br />Intelligent applications
+    </td>
+  </tr>
+</table>
 
+---
 
-## Contribution Snake
+## <code>04 / CONTRIBUTION LOOP</code>
 
 <div align="center">
+  <p><sub>Small steps, consistent iteration, and projects that keep moving.</sub></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fajarwisesa-maker/fajarwisesa-maker/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fajarwisesa-maker/fajarwisesa-maker/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation. If it is not visible, configure the workflow in the setup instructions." src="https://raw.githubusercontent.com/fajarwisesa-maker/fajarwisesa-maker/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="Animated snake moving through the GitHub contribution graph" src="https://raw.githubusercontent.com/fajarwisesa-maker/fajarwisesa-maker/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
-## Connect
-
-<div align="center">
-  <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/fajar-wisesa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <!-- VERIFY: Confirm this Instagram profile URL before publishing. -->
-  <a href="https://www.instagram.com/wise_esaa/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram: wise_esaa" /></a>
-  <!-- VERIFY: Confirm this YouTube handle URL before publishing. -->
-  <a href="https://www.youtube.com/@hi_bewise"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube: hi_bewise" /></a>
 </div>
 
 ---
 
+## <code>05 / CONNECT</code>
+
 <div align="center">
-  <sub>Thanks for stopping by. Feel free to explore the repositories and follow the journey.</sub>
+  <p>Interested in technology, useful products, and learning through building?</p>
+  <a href="https://github.com/fajarwisesa-maker"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/fajar-wisesa/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/wise_esaa/"><img src="https://img.shields.io/badge/Instagram-0B1020?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@hi_bewise"><img src="https://img.shields.io/badge/YouTube-0B1020?style=for-the-badge&logo=youtube&logoColor=FB7185" alt="YouTube" /></a>
+  <br /><br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,52:0F766E,100:0B1020&height=120&section=footer" alt="Decorative gradient footer" />
+  <sub><code>BUILD WITH CURIOSITY // IMPROVE WITH EVERY ITERATION</code></sub>
 </div>
